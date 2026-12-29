@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#10272d">
+  <title>Coastline — A Free Roam Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Open world game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">C</span><div><strong>COASTLINE</strong><small>FREE ROAM · PACIFIC COUNTY</small></div></div>
+      <div class="clock-card"><span class="sun-symbol" id="sun-symbol">☀</span><div><strong id="clock">08:24 AM</strong><small id="weather">CLEAR SKIES</small></div></div>
+      <div class="top-right"><div class="cash"><span>✦</span> <b>$ 2,450</b></div><button id="map-toggle" class="icon-btn" aria-label="Toggle map">⌖</button><button id="pause-btn" class="icon-btn" aria-label="Pause">Ⅱ</button></div>
+    </header>
+    <section class="mission-card"><div class="mission-label"><span class="pulse"></span> YOUR JOURNEY</div><strong id="objective">Explore Pacific County</strong><small id="subobjective">The whole coast is yours. Go anywhere.</small><div class="progress"><i id="progress"></i></div></section>
+    <section class="map-card"><canvas id="minimap" width="180" height="132"></canvas><div class="map-footer"><span><i class="map-dot"></i> YOU ARE HERE</span><b id="location-name">HARBOR DISTRICT</b></div></section>
+    <div class="vehicle-hud hidden" id="vehicle-hud"><div class="speed-wrap"><strong id="speed">00</strong><small>MPH</small></div><div class="vehicle-info"><span id="vehicle-icon">🚘</span><div><b id="vehicle-name">COUPE</b><small id="vehicle-state">PARKED</small></div></div><div class="fuel"><span>FUEL</span><i><b></b></i></div></div>
+    <div class="interaction hidden" id="interaction"><span class="key">E</span><span id="interaction-text">ENTER VEHICLE</span></div>
+    <div id="toast" class="toast"></div>
+    <div id="pause-screen" class="overlay hidden"><div class="pause-panel"><span class="eyebrow">PACIFIC COUNTY</span><h1>Take your time.</h1><p>A whole coastline to explore, no rush to get anywhere.</p><div class="pause-options"><button id="resume-btn">RESUME EXPLORING <span>→</span></button><button id="reset-btn">RESTART JOURNEY <span>↻</span></button></div><small>Take the scenic route. There is no wrong way to explore.</small></div></div>
+    <div class="controls-hint" id="controls-hint"><span>WASD</span> MOVE <i></i><span>SHIFT</span> RUN <i></i><span>SPACE</span> JUMP <i></i><span>E</span> ENTER / EXIT</div>
+    <div id="touch-controls" class="touch-controls"><div class="dpad"><button data-key="up">▲</button><div><button data-key="left">◀</button><button data-key="down">▼</button><button data-key="right">▶</button></div></div><div class="touch-actions"><button data-action="run">RUN</button><button data-action="jump">JUMP</button><button data-action="interact">ENTER</button></div></div>
+    <div class="discovery" id="discovery"><span>✦ NEW DISCOVERY</span><b id="discovery-name">PACIFIC PIER</b></div>
+  </main>
+  <script type="module" src="realism.js"></script>
+</body>
+</html>
